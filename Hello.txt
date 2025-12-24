@@ -1,7 +1,6 @@
 This is my first line... woohoo!!!
 
-feature one commit
-
+feature one commit 1+2
 
 feature two commit
 
