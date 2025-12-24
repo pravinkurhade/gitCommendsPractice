@@ -2,4 +2,7 @@ This is my first line... woohoo!!!
 
 feature one commit
 
+
+feature two commit
+
 This is my second line...
